@@ -1,0 +1,133 @@
+.wrapper {
+  font-family: 'Montserrat', sans-serif;
+  background: url("../images/500957-map-time-zones-the-world-business-world-Map-backgrounds.jpg") no-repeat center center fixed;
+  background-size: cover;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  color: #fff;
+}
+
+.main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.signInBox {
+  width: 100%;
+  max-width: 420px;
+  padding: 2rem;
+  background-color: rgba(0, 0, 0, 0.9);
+  border-radius: 15px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.7);
+  border: 2px solid #f1c40f;
+  text-align: center;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+.heading {
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #f1c40f;
+}
+
+.formGroup {
+  margin-bottom: 1rem;
+  text-align: left;
+}
+
+.label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #f1c40f;
+  font-weight: bold;
+}
+
+.input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 1rem;
+  background-color: #222;
+  color: #fff;
+}
+
+.input::placeholder {
+  color: #aaa;
+}
+
+.button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 1rem;
+  background-color: #f1c40f;
+  color: #111;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.button:hover {
+  background-color: #d4ac0d;
+  transform: scale(1.05);
+  color: #fff;
+}
+
+.link {
+  display: inline-block;
+  margin-top: 1rem;
+  color: #f1c40f;
+  font-size: 0.95rem;
+  text-decoration: none;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+.errorMessage {
+  color: #ff4d4d;
+  background-color: #330000;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ff4d4d;
+  border-radius: 5px;
+  text-align: center;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 600px) {
+  .signInBox {
+    padding: 1.5rem;
+  }
+
+  .heading {
+    font-size: 1.6rem;
+  }
+
+  .button {
+    font-size: 1rem;
+    padding: 10px;
+  }
+}

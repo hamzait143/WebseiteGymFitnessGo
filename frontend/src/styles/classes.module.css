@@ -1,0 +1,111 @@
+.pageWrapper {
+  font-family: 'Montserrat', sans-serif;
+  color: #f1c40f;
+  padding: 0;
+  margin: 0;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Hero Section */
+.heroSection {
+  background-image: url("../images/body.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed; /* Optional für Parallax-Effekt */
+  padding: 4rem 1rem;
+  text-align: center;
+  color: #f1c40f;
+}
+
+.heroContainer {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.heroSection h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.heroSection p {
+  font-size: 1.2rem;
+  color: #fff;
+}
+
+/* Einzelne Kurs-Sektionen */
+.classSection {
+  padding: 40px 20px;
+  background-color: #222;
+  color: #fff;
+  text-align: center;
+  border-bottom: 10px solid #f1c40f;
+}
+
+.classContainer {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.classContainer h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.classContainer p {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+  color: #ccc;
+}
+
+.classImage {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  border-radius: 8px;
+  border: 4px solid #f1c40f;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Kurs-Link */
+.classLink {
+  color: #f1c40f;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.classLink:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+  .heroSection h1 {
+    font-size: 2rem;
+  }
+
+  .classImage {
+    max-width: 90%;
+  }
+
+  .classContainer h2 {
+    font-size: 1.6rem;
+  }
+
+  .classContainer p {
+    font-size: 1rem;
+  }
+}

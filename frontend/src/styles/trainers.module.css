@@ -1,0 +1,131 @@
+/* Keyframes */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Container */
+.profileContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2rem;
+  background: #fff;
+  border-radius: 10px;
+  padding: 2rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 0.8s ease-in-out;
+  max-width: 1200px;
+  margin: 2rem auto;
+}
+
+/* Profile Details */
+.profileDetails {
+  flex: 1;
+  color: #222;
+  min-width: 300px;
+}
+
+.profileDetails h1 {
+  font-size: 2rem;
+  color: #222;
+  margin-bottom: 1rem;
+}
+
+.certification {
+  color: #f1c40f;
+  font-weight: bold;
+}
+
+.bio,
+.specialities {
+  color: #555;
+  font-size: 1rem;
+}
+
+/* Booking Section */
+.bookingSection {
+  flex: 1;
+  min-width: 300px;
+  background-color: #a09bf0;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.bookingSection h2 {
+  color: #222;
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #f1c40f;
+  padding-bottom: 0.5rem;
+}
+
+.bookingSection form label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+  color: #555;
+}
+
+.bookingSection form input {
+  width: 100%;
+  padding: 0.5rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+/* Message */
+.message {
+  color: #ff4d4d;
+  background-color: #330000;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ff4d4d;
+  border-radius: 5px;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+/* Button */
+.bookBtn {
+  background-color: #f1c40f;
+  color: #111;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 1rem;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.bookBtn:hover {
+  background-color: #d4ac0d;
+  transform: scale(1.05);
+}
+
+/* Profile Image */
+.profileImage img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .profileContainer {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .profileImage img {
+    margin: 0 auto;
+  }
+}

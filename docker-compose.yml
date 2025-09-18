@@ -1,0 +1,82 @@
+version: "3.8"
+
+services:
+  frontend:
+    build: ./frontend
+    ports:
+      - "10060:80"
+    depends_on:
+      - backend
+    networks:
+      - app-network
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    ports:
+      - "10065:10065"
+    environment:
+      - PORT=10065
+      - MONGO_URL=mongodb://mongo:27017/fitnessgo
+      - FRONTEND_ORIGIN=http://localhost:10060
+      - JWT_SECRET=your_strong_secret
+    depends_on:
+      - mongo
+    networks:
+      - app-network
+
+  backend1:
+    build: ./backend1
+    ports:
+      - "10062:10062"
+    environment:
+      - PORT=10062
+      - MONGO_URL=mongodb://mongo:27017/fitnessgo
+      - FRONTEND_ORIGIN=http://localhost:10060
+      - JWT_SECRET=your_strong_secret
+    depends_on:
+      - mongo
+    networks:
+      - app-network
+
+  backend2:
+    build: ./backend2
+    ports:
+      - "10063:10063"
+    environment:
+      - PORT=10063
+      - MONGO_URL=mongodb://mongo:27017/fitnessgo
+      - FRONTEND_ORIGIN=http://localhost:10060
+      - JWT_SECRET=your_strong_secret
+    depends_on:
+      - mongo
+    networks:
+      - app-network
+
+  backend3:
+    build: ./backend3
+    ports:
+      - "10064:10064"
+    environment:
+      - PORT=10064
+      - MONGO_URL=mongodb://mongo:27017/fitnessgo
+      - FRONTEND_ORIGIN=http://localhost:10060
+      - JWT_SECRET=your_strong_secret
+    depends_on:
+      - mongo
+    networks:
+      - app-network
+
+  mongo:
+    image: mongo:6
+    ports:
+      - "10061:27017"
+    volumes:
+      - ./database:/data/db
+    networks:
+      - app-network
+
+networks:
+  app-network:
+    driver: bridge

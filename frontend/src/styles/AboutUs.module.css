@@ -1,0 +1,120 @@
+.aboutMain {
+  padding: 2rem;
+  background-color: #000;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+/* Hero Section */
+.heroSection {
+  background: url("../images/lift2.jpg");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 4rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  height: 60vh;
+  text-align: center;
+  border-radius: 8px;
+}
+
+.heroContainer {
+  max-width: 800px;
+}
+
+.heroTitle {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  font-weight: 700;
+  color: #f1c40f;
+}
+
+.heroSubtitle {
+  font-size: 1.2rem;
+  max-width: 600px;
+  color: #fff;
+}
+
+/* General Section Styling */
+.section {
+  padding: 40px 0;
+  background-color: #111;
+  color: #fff;
+  text-align: justify;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.sectionContainer {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.sectionTitle {
+  font-size: 2rem;
+  color: #f1c40f;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+/* Trainers Section */
+.trainerWrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.trainerCard {
+  text-align: center;
+  max-width: 250px;
+  background-color: #222;
+  padding: 1rem;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.trainerCard:hover {
+  transform: scale(1.05);
+}
+
+.trainerCard img {
+  width: 100%;
+  max-width: 200px;
+  border-radius: 50%;
+  border: 4px solid #f1c40f;
+  margin-bottom: 10px;
+}
+
+/* Facilities List */
+.facilityList {
+  list-style: disc;
+  padding-left: 2rem;
+  line-height: 1.6;
+  color: #ddd;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .heroTitle {
+    font-size: 2rem;
+  }
+
+  .heroSubtitle {
+    font-size: 1rem;
+  }
+
+  .trainerWrapper {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .trainerCard {
+    max-width: 90%;
+  }
+}

@@ -1,0 +1,176 @@
+/* Admin Dashboard Container */
+.adminDashboard {
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: #222;
+  border-radius: 12px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+  text-align: center;
+}
+
+.title {
+  color: #f1c40f;
+  font-size: 3rem;
+  margin-bottom: 40px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.dashboardContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: space-around;
+  padding: 20px;
+}
+
+.dashboardCard {
+  background-color: #222;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+  flex: 1 1 45%;
+  max-width: 500px;
+  text-align: center;
+}
+
+.statsContainer {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.statBox {
+  background: #333;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  flex: 1;
+  max-width: 300px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.statBox:hover {
+  transform: scale(1.05);
+}
+
+.statBox h3 {
+  color: #f1c40f;
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.statBox p {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #fff;
+}
+
+.dashboardTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: #1e1e1e;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.dashboardTable th,
+.dashboardTable td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid #444;
+}
+
+.dashboardTable th {
+  background-color: #f1c40f;
+  color: #111;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+}
+
+.dashboardTable td {
+  background-color: #222;
+  color: #fff;
+}
+
+.dashboardTable tr:hover {
+  background: #333;
+}
+
+.contactMessages {
+  margin-top: 40px;
+  text-align: left;
+}
+
+.contactMessages h2 {
+  color: #f1c40f;
+  border-bottom: 2px solid #f1c40f;
+  padding-bottom: 10px;
+  font-size: 2rem;
+}
+
+.contactMessages ul {
+  list-style: none;
+  padding: 0;
+}
+
+.contactMessages li {
+  padding: 12px 20px;
+  background: #2a9d8f;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  font-weight: bold;
+  color: #fff;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .statsContainer {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .dashboardCard {
+    flex: 1 1 100%;
+  }
+
+  .dashboardTable th,
+  .dashboardTable td {
+    font-size: 0.9rem;
+  }
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  padding: 5px 0;
+}
+
+canvas {
+  max-width: 100%;
+  height: auto;
+}
+
+button {
+  padding: 12px 30px;
+  background-color: #f1c40f;
+  color: #111;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+button:hover {
+  background-color: #d4ac0d;
+  transform: scale(1.1);
+}

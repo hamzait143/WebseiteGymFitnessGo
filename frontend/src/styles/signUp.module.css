@@ -1,0 +1,158 @@
+.signUpWrapper {
+  min-height: 100vh;
+  font-family: 'Montserrat', sans-serif;
+  background-image: url("../images/grey.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed; /* Optional für Parallax-Effekt */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  color: #fff;
+}
+
+/* Form Container */
+.signUpForm {
+  width: 100%;
+  max-width: 500px;
+  padding: 30px;
+  background-color: #222;
+  border-radius: 15px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.7);
+  border: 2px solid #f1c40f;
+}
+
+.signUpForm h2 {
+  margin-bottom: 20px;
+  color: #f1c40f;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.signUpForm label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #f1c40f;
+  text-align: left;
+}
+
+.signUpForm input[type="text"],
+.signUpForm input[type="email"],
+.signUpForm input[type="password"],
+.signUpForm select,
+.signUpForm textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0 18px;
+  border: 1px solid #444;
+  border-radius: 10px;
+  font-size: 1rem;
+  background-color: #333;
+  color: #fff;
+  box-sizing: border-box;
+}
+
+.signUpForm input::placeholder,
+.signUpForm textarea::placeholder {
+  color: #aaa;
+}
+
+.signUpForm button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 10px;
+  background-color: #f1c40f;
+  color: #111;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.signUpForm button:hover {
+  background-color: #d4ac0d;
+  transform: scale(1.05);
+}
+
+/* Error Message */
+.errorMessage {
+  color: #ff4d4d;
+  background-color: #330000;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ff4d4d;
+  border-radius: 5px;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+/* Password Visibility Toggle */
+.passwordContainer {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.passwordContainer input[type="password"],
+.passwordContainer input[type="text"] {
+  width: 100%;
+  padding-right: 60px;
+}
+
+.showPassword {
+  position: absolute;
+  right: 10px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  color: #aaa;
+  font-size: 0.9rem;
+}
+
+.showPassword input[type="checkbox"] {
+  margin-right: 5px;
+}
+
+/* Terms */
+.terms {
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+  gap: 8px;
+  font-size: 0.95rem;
+}
+
+.terms label {
+  color: #fff;
+}
+
+.terms a {
+  color: #f1c40f;
+  text-decoration: underline;
+}
+
+.terms a:hover {
+  color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .signUpForm {
+    max-width: 90%;
+    padding: 20px;
+  }
+
+  .signUpForm h2 {
+    font-size: 1.7rem;
+  }
+
+  .signUpForm button {
+    font-size: 1rem;
+  }
+}

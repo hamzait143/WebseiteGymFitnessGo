@@ -1,0 +1,129 @@
+/* General Header Styling */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #000;
+  padding: 1rem 2rem;
+  position: relative;
+  z-index: 20;
+}
+
+/* Branding Link */
+.fitnessgoLink {
+  color: #f1c40f;
+  font-size: 1.8rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.fitnessgoLink:hover {
+  color: #fff;
+}
+
+/* Navigation Bar Styling */
+.navBar {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navBar li {
+  position: relative;
+}
+
+/* General Link Style */
+.navBar li a,
+.dropbtn {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  display: inline-block;
+  transition: background-color 0.3s, color 0.3s;
+  cursor: pointer;
+}
+
+/* Hover Effect */
+.navBar li a:hover,
+.dropbtn:hover {
+  background-color: #f1c40f;
+  color: #000;
+}
+
+/* Active State */
+.active {
+  background-color: #f1c40f;
+  color: #000;
+}
+
+/* Dropdown */
+.dropdownContent {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #111;
+  border-radius: 8px;
+  min-width: 180px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  z-index: 100;
+}
+
+.dropdownContent a {
+  display: block;
+  padding: 12px 16px;
+  text-decoration: none;
+  color: #fff;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.dropdownContent a:hover {
+  background-color: #f1c40f;
+  color: #000;
+}
+
+.dropdown:hover .dropdownContent {
+  display: block;
+}
+
+/* Make Dropdown Link behave like normal nav items */
+.dropbtn {
+  background: none;
+  border: none;
+}
+
+/* Ensure dropdown active link is highlighted */
+.dropdownContent a.active {
+  background-color: #f1c40f;
+  color: #000;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navBar {
+    flex-direction: column;
+    align-items: flex-start;
+    background-color: #000;
+    padding: 1rem;
+  }
+
+  .navBar li {
+    margin: 0.5rem 0;
+  }
+
+  .dropdownContent {
+    position: static;
+    width: 100%;
+    box-shadow: none;
+  }
+
+  .dropbtn {
+    width: 100%;
+    text-align: left;
+  }
+}

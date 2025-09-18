@@ -1,0 +1,155 @@
+.membershipPlans {
+  background-image: url("../images/cropped-3840-2160-692043.jpg");
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  padding: 40px 0;
+  text-align: center;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.membershipContainer {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+.membershipPlans h1 {
+  margin-bottom: 20px;
+  font-size: 2.5rem;
+  color: #f1c40f;
+}
+
+.plans {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.plan {
+  background: rgba(51, 51, 51, 0.9);
+  border: 2px solid #f1c40f;
+  border-radius: 8px;
+  padding: 20px;
+  width: 300px;
+  transition: transform 0.3s ease;
+  color: #fff;
+  text-align: left;
+}
+
+.plan:hover {
+  transform: scale(1.05);
+}
+
+.plan h2 {
+  color: #f1c40f;
+  margin-bottom: 0.5rem;
+}
+
+.plan p {
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  color: #ccc;
+}
+
+.plan ul {
+  list-style-type: none;
+  padding: 0;
+  margin-bottom: 1rem;
+}
+
+.plan ul li {
+  background: #444;
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 4px;
+}
+
+.price {
+  font-size: 1.5rem;
+  margin: 1rem 0;
+  color: #f1c40f;
+}
+
+.joinBtn {
+  background: #f1c40f;
+  color: #000;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 1rem;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+.joinBtn:hover {
+  background: #d4ac0d;
+}
+
+/* Join Us Section */
+.joinUs {
+  background: #000;
+  color: #e6e217;
+  padding: 40px 0;
+}
+
+.joinUsContent {
+  max-width: 1000px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+.joinUs h2 {
+  text-align: center;
+  color: #f1c40f;
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+
+.joinUs p {
+  font-size: 1.1rem;
+  color: #ccc;
+  text-align: center;
+}
+
+.joinUs ol {
+  margin: 20px auto;
+  padding-left: 1.5rem;
+  max-width: 800px;
+  color: #f1c40f;
+}
+
+.joinUs ol li {
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .plans {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .plan {
+    width: 90%;
+  }
+
+  .membershipPlans h1,
+  .joinUs h2 {
+    font-size: 2rem;
+  }
+}

@@ -1,0 +1,91 @@
+/* Keyframes for fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.main {
+  padding: 40px 0;
+  background-image: url(../images/lifts.jpg);
+  background-blend-mode: multiply;
+  background-size: cover;
+  background-position: center;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0);
+  border-radius: 8px;
+}
+
+.heading {
+  font-size: 2.5rem;
+  font-weight: 700;
+  font-family: 'Montserrat', sans-serif;
+  color: #f1c40f;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 30px;
+  text-align: center;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  border-bottom: 3px solid #f1c40f;
+  padding-bottom: 10px;
+}
+
+.offer {
+  background-color: #333;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.offer h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  color: #f1c40f;
+}
+
+.offer p {
+  font-size: 1.1rem;
+}
+
+.btnSignup {
+  display: inline-block;
+  background-color: #f1c40f;
+  color: #000;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 10px;
+  text-decoration: none;
+  font-size: 1rem;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+.btnSignup:hover {
+  background-color: #d4ac0d;
+}
+
+footer {
+  background-color: #111;
+  color: #fff;
+  text-align: center;
+  padding: 20px 0;
+}
+
+footer p a {
+  color: #f1c40f;
+  text-decoration: none;
+}
+
+footer p a:hover {
+  text-decoration: underline;
+}

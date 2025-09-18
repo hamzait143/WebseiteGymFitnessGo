@@ -1,0 +1,362 @@
+/* Root Container */
+.homeContainer {
+  background-color: #111;
+  font-family: 'Montserrat', sans-serif;
+  color: #f1c40f;
+}
+
+/* Hero Section */
+.hero {
+  background: url("../images/Herobg.jpg") no-repeat center center;
+  background-size: cover;
+  padding: 6rem 2rem;
+  text-align: center;
+  position: relative;
+  color: #dac400;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.heroContent {
+  position: relative;
+  z-index: 1;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.heroContent h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.6);
+}
+
+.heroContent p {
+  font-size: 1.5rem;
+  font-weight: 400;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+  color: #f9e79f;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.6);
+}
+
+.heroContent button {
+  font-size: 1.2rem;
+  padding: 0.75rem 2rem;
+  border-radius: 999px;
+  background-color: #f1c40f;
+  color: #000;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.heroContent button:hover {
+  background-color: #d4ac0d;
+  transform: scale(1.05);
+}
+
+.heroContentBox {
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 2rem;
+  border-radius: 12px;
+  max-width: 800px;
+  margin: 0 auto;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+.heroContentBox h1,
+.heroContentBox p {
+  color: #f1c40f;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.7);
+}
+
+.ctaButton {
+  background-color: #f1c40f;
+  color: #000;
+  border: none;
+  padding: 1rem 2rem;
+  font-size: 1.2rem;
+  border-radius: 25px;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+.ctaButton:hover {
+  background-color: #d4ac0d;
+  transform: scale(1.05);
+}
+
+
+.sectionWrapper {
+  text-align: center;
+  width: 100%;
+}
+
+
+/* Features Section */
+.features {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  padding: 4rem 1rem;
+  background: #000; 
+}
+
+.featureCard {
+  background: #f1c40f;
+  width: 280px;
+  border-radius: 12px;
+  text-align: center;
+  padding: 1rem;
+  color: #000;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.featureCard:hover {
+  transform: scale(1.05); /* ✅ Zoom */
+  box-shadow: 0 0 15px rgba(241, 196, 15, 0.6); /* Optional: Glow-Effekt */
+}
+.featureCard img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+/* Membership Plans Section Wrapper */
+.plansSection {
+  background-color: #000; /* Schwarz wie der Rest */
+  padding: 4rem 1rem;
+  text-align: center;
+}
+
+.plansSection h2 {
+  color: #f1c40f;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+/* Plan Container */
+.plansContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+/* Individual Plan Card */
+.plan {
+  background: #222;
+  color: #fff;
+  padding: 2rem;
+  border-radius: 10px;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 0 10px #000;
+  transition: transform 0.3s ease;
+}
+
+.plan:hover {
+  transform: scale(1.03);
+}
+
+.plan h3 {
+  color: #f1c40f;
+  margin-bottom: 0.5rem;
+}
+
+.plan p {
+  margin: 0.5rem 0;
+}
+
+.planButton {
+  margin-top: 1rem;
+  background-color: #f1c40f;
+  color: #000;
+  border: none;
+  border-radius: 25px;
+  padding: 0.7rem 1.5rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.planButton:hover {
+  background-color: #d4ac0d;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .plansContainer {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .plan {
+    width: 100%;
+    max-width: 350px;
+  }
+}
+
+
+/* Abschnitt-Überschriften zentrieren */
+#testimonials h2,
+#special-offers h2 {
+  text-align: center;
+  color: #f1c40f;
+  font-size: 2rem;
+  margin-top: 3rem;
+  margin-bottom: 2rem;
+  font-weight: bold;
+}
+
+/* Testimonials */
+.testimonial {
+  background: #f1f1f1;
+  color: #333;
+  padding: 1.5rem;
+  margin: 1rem auto;
+  max-width: 600px;
+  border-radius: 10px;
+  font-style: italic;
+  border: 2px solid #f1c40f;
+  box-shadow: 0 0 10px rgba(241, 196, 15, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.testimonial:hover {
+  transform: scale(1.02);
+}
+
+.testimonial:nth-of-type(2) {
+  background-color: #f1c40f;
+  color: #000;
+  border: 2px solid #fff;
+}
+
+/* Special Offers */
+.offer {
+  background: #222;
+  color: #fff;
+  padding: 2rem;
+  margin: 1.5rem auto;
+  max-width: 500px;
+  border-radius: 10px;
+  text-align: center;
+  border: 2px solid #f1c40f;
+  box-shadow: 0 0 12px rgba(241, 196, 15, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.offer:hover {
+  transform: scale(1.02);
+}
+
+.offer h3 {
+  color: #f1c40f;
+  margin-bottom: 1rem;
+}
+
+.offer p {
+  margin-bottom: 1.2rem;
+}
+
+.offerButton {
+  background-color: #f1c40f;
+  color: #000;
+  border: none;
+  border-radius: 25px;
+  padding: 0.6rem 1.8rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.offerButton:hover {
+  background-color: #d4ac0d;
+  transform: scale(1.05);
+}
+
+
+/* Trial Training Form */
+.container {
+  background: #111;
+  padding: 2rem;
+  max-width: 800px;
+  margin: 2rem auto;
+  border-radius: 10px;
+  color: #fff;
+}
+
+.formGroup {
+  margin-bottom: 1rem;
+}
+
+.formGroup label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+  color: #f1c40f;
+}
+
+.formGroup input {
+  width: 100%;
+  padding: 0.8rem;
+  border-radius: 8px;
+  border: 2px solid #f1c40f;
+  background-color: #000;
+  color: #fff;
+}
+
+.submitButton {
+  background-color: #f1c40f;
+  color: #000;
+  border: none;
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  border-radius: 25px;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.submitButton:hover {
+  background-color: #d4ac0d;
+}
+
+.formMessage {
+  margin-top: 1rem;
+  color: #00e676;
+  font-weight: bold;
+}
+
+/* Address and Hours */
+.address, .openingHours {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 768px) {
+  .featureCard, .plan, .offer {
+    width: 100%;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .ctaButton {
+    width: 100%;
+  }
+}
